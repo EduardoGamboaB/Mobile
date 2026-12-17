@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Cerca",
+    "slug": "cerca-app",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#121014",
+    "scheme": "cerca",
+    "splash": { "backgroundColor": "#121014" },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.cerca.mobile",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Cerca usa tu ubicación aproximada para mostrarte personas cerca de ti. Nunca mostramos tu ubicación exacta.",
+        "NSPhotoLibraryUsageDescription": "Cerca necesita acceso a tus fotos para tu foto de perfil."
+      }
+    },
+    "android": {
+      "package": "app.cerca.mobile",
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"]
+    },
+    "web": { "bundler": "metro" },
+    "plugins": [
+      ["expo-location", { "locationWhenInUsePermission": "Cerca usa tu ubicación aproximada para mostrarte personas cerca de ti." }],
+      ["expo-image-picker", { "photosPermission": "Cerca necesita acceso a tus fotos para tu foto de perfil." }]
+    ]
+  }
+}
